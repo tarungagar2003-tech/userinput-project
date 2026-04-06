@@ -1,0 +1,66 @@
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; 
+}
+
+
+.box input {
+  width: 250px;
+  padding: 8px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  outline: none;
+}
+
+
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.div2{
+    margin-left: 280px;
+    
+}
+
+.tarun{
+    background-color: lightcoral;
+}
+
+
+table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: white;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+}
+
+td, th {
+  padding: 10px;
+  text-align: center;
+}
+
+
+
+
